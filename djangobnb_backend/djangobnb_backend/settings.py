@@ -25,7 +25,7 @@ SITE_ID = 1
 WEBSITE_URL = 'http://localhost:8000'
 
 
-CHANNELS_LAYERS = {
+CHANNEL_LAYERS = {
     "default": {
         "BACKEND": "channels.layers.InMemoryChannelLayer"
     }
